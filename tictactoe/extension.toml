@@ -1,0 +1,4 @@
+id = "tictactoe"
+name = "Tic-Tac-Toe"
+command = ["./kainote-tictactoe"]
+timeout = "3s"
